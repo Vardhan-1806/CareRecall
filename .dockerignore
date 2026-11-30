@@ -1,0 +1,14 @@
+.git
+.github
+.vscode
+.codex
+.agents
+node_modules
+data
+test
+docs
+.env
+.env.*
+!.env.example
+npm-debug.log*
+*.log
